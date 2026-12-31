@@ -2,234 +2,389 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="A modern, responsive static website built with HTML, CSS and JavaScript.">
+  <title>NOVA Studio | Creative Digital Experiences</title>
+  <meta name="description" content="NOVA Studio creates beautiful websites, digital experiences and creative solutions for ambitious brands.">
+  <meta name="theme-color" content="#0b1020">
 
-    <title>NovaWeb | Modern Digital Experience</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="style.css">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
 </head>
 
 <body>
+  <div class="progress-bar" id="progressBar"></div>
 
-    <!-- Navigation -->
-    <header class="header">
-        <nav class="navbar container">
+  <header class="header" id="header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#home">
+        <span class="logo-icon">N</span>
+        NOVA<span class="logo-dot">.</span>
+      </a>
 
-            <a href="#home" class="logo">Nova<span>Web.</span></a>
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
 
-            <button class="menu-toggle" id="menuToggle"
-                aria-label="Toggle navigation" aria-expanded="false">
-                ☰
-            </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#work" class="nav-link">Our Work</a>
+        <a href="#contact" class="nav-link nav-cta">Let's Talk <span>↗</span></a>
+      </div>
 
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+      <button class="theme-toggle" id="themeToggle"
+        aria-label="Toggle color theme" title="Toggle theme">☾</button>
+    </nav>
+  </header>
 
-        </nav>
-    </header>
+  <main>
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="hero-glow glow-one"></div>
+      <div class="hero-glow glow-two"></div>
 
-    <main>
+      <div class="container hero-layout">
+        <div class="hero-content reveal">
+          <div class="eyebrow">
+            <span class="status-dot"></span>
+            CREATIVE DIGITAL STUDIO
+          </div>
 
-        <!-- Hero Section -->
-        <section class="hero" id="home">
-            <div class="container hero-content">
+          <h1>
+            We build<br>
+            digital things<br>
+            <span class="gradient-text">that matter.</span>
+          </h1>
 
-                <span class="tagline">WELCOME TO NOVAWEB</span>
+          <p class="hero-description">
+            Turning ambitious ideas into unforgettable digital experiences.
+            We combine creativity, technology and strategy to make brands
+            stand out.
+          </p>
 
-                <h1>
-                    Build Your Digital
-                    <span>Future Today.</span>
-                </h1>
-
-                <p>
-                    We create beautiful, modern and responsive
-                    digital experiences that help bring your ideas to life.
-                </p>
-
-                <div class="hero-buttons">
-                    <a href="#services" class="btn btn-primary">
-                        Explore Services
-                    </a>
-
-                    <a href="#about" class="btn btn-outline">
-                        Learn More
-                    </a>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- About Section -->
-        <section class="section about" id="about">
-
-            <div class="container about-content">
-
-                <div class="about-text">
-                    <span class="section-label">ABOUT US</span>
-
-                    <h2>Turning Ideas Into <span>Reality</span></h2>
-
-                    <p>
-                        Welcome to NovaWeb! We believe that every
-                        great idea deserves a beautiful digital home.
-                    </p>
-
-                    <p>
-                        Our goal is to create user-friendly,
-                        responsive and modern websites that work
-                        smoothly across all devices.
-                    </p>
-
-                    <a href="#contact" class="btn btn-primary">
-                        Contact Us
-                    </a>
-                </div>
-
-                <div class="about-card">
-                    <div class="about-icon">✦</div>
-                    <h3>Creative Design</h3>
-                    <p>
-                        Modern layouts, attractive colors and
-                        excellent user experiences.
-                    </p>
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- Services Section -->
-        <section class="section services" id="services">
-
-            <div class="container">
-
-                <div class="section-heading">
-                    <span class="section-label">WHAT WE DO</span>
-                    <h2>Our <span>Services</span></h2>
-                    <p>Everything you need to build your online presence.</p>
-                </div>
-
-                <div class="services-grid">
-
-                    <article class="service-card">
-                        <div class="service-icon">💻</div>
-                        <h3>Web Development</h3>
-                        <p>
-                            Clean and responsive websites
-                            built with modern technologies.
-                        </p>
-                    </article>
-
-                    <article class="service-card">
-                        <div class="service-icon">🎨</div>
-                        <h3>Web Design</h3>
-                        <p>
-                            Beautiful designs that make
-                            your website stand out.
-                        </p>
-                    </article>
-
-                    <article class="service-card">
-                        <div class="service-icon">⚡</div>
-                        <h3>Fast Performance</h3>
-                        <p>
-                            Lightweight websites designed
-                            for smooth performance.
-                        </p>
-                    </article>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- Contact Section -->
-        <section class="section contact" id="contact">
-
-            <div class="container">
-
-                <div class="section-heading">
-                    <span class="section-label">GET IN TOUCH</span>
-                    <h2>Let's <span>Connect</span></h2>
-                    <p>Have a question? Send us a message.</p>
-                </div>
-
-                <form id="contactForm" class="contact-form">
-
-                    <label for="name">Your Name</label>
-                    <input
-                        type="text"
-                        id="name"
-                        placeholder="Enter your name"
-                        required
-                    >
-
-                    <label for="email">Your Email</label>
-                    <input
-                        type="email"
-                        id="email"
-                        placeholder="Enter your email"
-                        required
-                    >
-
-                    <label for="message">Your Message</label>
-                    <textarea
-                        id="message"
-                        rows="5"
-                        placeholder="Write your message..."
-                        required
-                    ></textarea>
-
-                    <button type="submit" class="btn btn-primary">
-                        Send Message
-                    </button>
-
-                    <p id="formStatus" class="form-status"
-                        aria-live="polite"></p>
-
-                </form>
-
-            </div>
-
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-
-        <div class="container">
-
-            <a href="#home" class="logo footer-logo">
-                Nova<span>Web.</span>
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">
+              Explore our work <span>↗</span>
             </a>
+            <a href="#about" class="btn btn-outline">
+              Discover NOVA
+            </a>
+          </div>
 
-            <p>
-                Creating modern digital experiences.
-            </p>
-
-            <p class="copyright">
-                &copy; <span id="year"></span> NovaWeb.
-                All Rights Reserved.
-            </p>
-
+          <div class="hero-note">
+            <span class="note-line"></span>
+            GOOD IDEAS DESERVE GREAT DESIGN.
+          </div>
         </div>
 
-    </footer>
+        <div class="hero-visual reveal">
+          <div class="visual-orbit orbit-one"></div>
+          <div class="visual-orbit orbit-two"></div>
 
-    <script src="main.js"></script>
+          <div class="visual-card">
+            <div class="visual-card-top">
+              <span>CREATIVE MODE</span>
+              <span class="live-indicator">● LIVE</span>
+            </div>
+
+            <div class="visual-art">
+              <div class="art-circle"></div>
+              <div class="art-square"></div>
+              <div class="art-ring"></div>
+              <div class="art-text">CREATE<br>WITHOUT<br>LIMITS<span>.</span></div>
+            </div>
+
+            <div class="visual-card-bottom">
+              <span>IDEAS INTO REALITY</span>
+              <span>EST. 2026</span>
+            </div>
+          </div>
+
+          <div class="floating-tag tag-top">✦ Design first</div>
+          <div class="floating-tag tag-bottom">↗ Think bigger</div>
+        </div>
+      </div>
+
+      <div class="container hero-bottom">
+        <span>SCROLL TO EXPLORE</span>
+        <span class="scroll-arrow">↓</span>
+        <span>INNOVATION STARTS HERE</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-label">01 / ABOUT US</span>
+          <h2>Not just another<br>digital <span class="gradient-text">agency.</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-left reveal">
+            <div class="about-symbol">✳</div>
+            <h3>We believe great design changes everything.</h3>
+          </div>
+
+          <div class="about-right reveal">
+            <p>
+              NOVA is a creative digital studio focused on building
+              meaningful online experiences. We believe every brand has
+              a story worth telling and every idea deserves thoughtful
+              execution.
+            </p>
+            <p>
+              From the first sketch to the final launch, our approach
+              combines strategic thinking, modern design and reliable
+              technology.
+            </p>
+            <a href="#contact" class="text-link">Let's create something <span>↗</span></a>
+          </div>
+        </div>
+
+        <div class="stats-grid reveal">
+          <div class="stat">
+            <strong>01</strong>
+            <span>Creative thinking</span>
+          </div>
+          <div class="stat">
+            <strong>02</strong>
+            <span>Purposeful design</span>
+          </div>
+          <div class="stat">
+            <strong>03</strong>
+            <span>Smart technology</span>
+          </div>
+          <div class="stat">
+            <strong>04</strong>
+            <span>Lasting impact</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-label">02 / WHAT WE DO</span>
+          <h2>Ideas transformed<br>into <span class="gradient-text">experiences.</span></h2>
+          <p>Everything you need to build a stronger digital presence.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <span class="service-number">01</span>
+            <div class="service-icon">✳</div>
+            <h3>Web Design</h3>
+            <p>Beautiful, intuitive and user-focused interfaces that make every interaction memorable.</p>
+            <span class="service-arrow">↗</span>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-number">02</span>
+            <div class="service-icon">⌘</div>
+            <h3>Development</h3>
+            <p>Fast, responsive and scalable websites built with modern web technologies.</p>
+            <span class="service-arrow">↗</span>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-number">03</span>
+            <div class="service-icon">◈</div>
+            <h3>Brand Identity</h3>
+            <p>Distinctive visual identities that communicate your personality and values.</p>
+            <span class="service-arrow">↗</span>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-number">04</span>
+            <div class="service-icon">◎</div>
+            <h3>Digital Strategy</h3>
+            <p>Thoughtful digital solutions designed to help your business move forward.</p>
+            <span class="service-arrow">↗</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section work-section" id="work">
+      <div class="container">
+        <div class="work-heading reveal">
+          <div class="section-heading">
+            <span class="section-label">03 / SELECTED WORK</span>
+            <h2>Made with<br><span class="gradient-text">intention.</span></h2>
+          </div>
+          <p>A glimpse into the creative possibilities of thoughtful digital design.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card project-large reveal">
+            <div class="project-art project-art-one">
+              <div class="project-decoration">AURA</div>
+              <div class="project-mockup">
+                <span>LIVE BEAUTIFULLY.</span>
+                <strong>Less noise.<br>More you.</strong>
+                <div class="mockup-circle"></div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3>Aura Living</h3>
+                <p>Brand Identity · Web Design</p>
+              </div>
+              <span class="project-link">↗</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-art project-art-two">
+              <div class="project-shape"></div>
+              <span class="project-word">MOVE<br>BEYOND.</span>
+              <span class="project-mini">VOLT / 001</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3>Volt Athletics</h3>
+                <p>Creative Direction · UI Design</p>
+              </div>
+              <span class="project-link">↗</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-art project-art-three">
+              <div class="coffee-cup">N</div>
+              <span class="coffee-title">GOOD<br>THINGS<br>BREW.</span>
+              <span class="coffee-sub">THE DAILY RITUAL</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3>Daily Ritual</h3>
+                <p>Branding · Digital Experience</p>
+              </div>
+              <span class="project-link">↗</span>
+            </div>
+          </article>
+        </div>
+        <p class="portfolio-note">Concept projects created to showcase our creative direction.</p>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section process-section" id="process">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-label">04 / OUR APPROACH</span>
+          <h2>Simple process.<br><span class="gradient-text">Exceptional results.</span></h2>
+        </div>
+
+        <div class="process-list">
+          <div class="process-item reveal">
+            <span class="process-number">01</span>
+            <div>
+              <h3>Discover</h3>
+              <p>We understand your goals, audience, challenges and vision.</p>
+            </div>
+            <span class="process-symbol">↗</span>
+          </div>
+
+          <div class="process-item reveal">
+            <span class="process-number">02</span>
+            <div>
+              <h3>Design</h3>
+              <p>We transform ideas into meaningful concepts and visual experiences.</p>
+            </div>
+            <span class="process-symbol">↗</span>
+          </div>
+
+          <div class="process-item reveal">
+            <span class="process-number">03</span>
+            <div>
+              <h3>Develop</h3>
+              <p>We bring the approved design to life with clean, responsive code.</p>
+            </div>
+            <span class="process-symbol">↗</span>
+          </div>
+
+          <div class="process-item reveal">
+            <span class="process-number">04</span>
+            <div>
+              <h3>Deliver</h3>
+              <p>We launch, refine and help your digital presence grow.</p>
+            </div>
+            <span class="process-symbol">↗</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div class="contact-glow"></div>
+          <span class="section-label">05 / LET'S CONNECT</span>
+          <h2>Have a big idea?<br><span class="gradient-text">Let's make it happen.</span></h2>
+          <p>Tell us what you're imagining. We'd love to hear about it.</p>
+
+          <form id="contactForm" class="contact-form">
+            <div class="form-row">
+              <label>
+                Your name
+                <input type="text" id="name" name="name"
+                  placeholder="John Doe" required maxlength="80">
+              </label>
+              <label>
+                Your email
+                <input type="email" id="email" name="email"
+                  placeholder="john@example.com" required maxlength="120">
+              </label>
+            </div>
+
+            <label>
+              Your message
+              <textarea id="message" name="message"
+                placeholder="Tell us about your project..." required maxlength="2000"></textarea>
+            </label>
+
+            <button class="btn btn-primary submit-btn" type="submit">
+              Send your message <span>↗</span>
+            </button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="logo" href="#home">
+          <span class="logo-icon">N</span>
+          NOVA<span class="logo-dot">.</span>
+        </a>
+        <p>Designing tomorrow, today.</p>
+        <a href="#home" class="back-top">BACK TO TOP ↑</a>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> NOVA Studio. All rights reserved.</span>
+        <span>CREATED WITH PURPOSE ✳</span>
+      </div>
+    </div>
+  </footer>
 
 </body>
 </html>
