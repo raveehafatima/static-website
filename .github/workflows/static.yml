@@ -1,5 +1,5 @@
 
-name: Deploy NovaWeb Website
+name: Deploy NOVA Website
 
 on:
   push:
@@ -19,29 +19,24 @@ concurrency:
 
 jobs:
   deploy:
-    runs-on: ubuntu-latest
-
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
 
+    runs-on: ubuntu-latest
+
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-      # Step 1: Get repository files
-      - name: Checkout Repository
-        uses: actions/checkout@v6
-
-      # Step 2: Configure GitHub Pages
-      - name: Setup GitHub Pages
+      - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
-      # Step 3: Upload website files
-      - name: Upload Website Artifact
-        uses: actions/upload-pages-artifact@v4
+      - name: Upload website files
+        uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'
+          path: .
 
-      # Step 4: Deploy website
-      - name: Deploy to GitHub Pages
+      - name: Deploy website
         id: deployment
         uses: actions/deploy-pages@v4
