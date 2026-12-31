@@ -1,47 +1,235 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Static Website</title>
+
+    <meta name="description" content="A modern, responsive static website built with HTML, CSS and JavaScript.">
+
+    <title>NovaWeb | Modern Digital Experience</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-    <header>
-        <nav>
-            <h2>My Website</h2>
-            <ul>
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">Nova<span>Web.</span></a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
+
         </nav>
     </header>
 
-    <section id="home" class="hero">
-        <h1>Welcome to My Website</h1>
-        <p>Explore my first static website built with HTML, CSS and JavaScript.</p>
-        <button id="welcomeBtn">Click Me</button>
-    </section>
+    <main>
 
-    <section id="about" class="about">
-        <h2>About Us</h2>
-        <p>
-            This is a simple static website created using HTML,
-            CSS and JavaScript. It is responsive and easy to use.
-        </p>
-    </section>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container hero-content">
 
-    <section id="contact" class="contact">
-        <h2>Contact Us</h2>
-        <p>Email: example@gmail.com</p>
-    </section>
+                <span class="tagline">WELCOME TO NOVAWEB</span>
 
-    <footer>
-        <p>&copy; 2026 My Website. All Rights Reserved.</p>
+                <h1>
+                    Build Your Digital
+                    <span>Future Today.</span>
+                </h1>
+
+                <p>
+                    We create beautiful, modern and responsive
+                    digital experiences that help bring your ideas to life.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#services" class="btn btn-primary">
+                        Explore Services
+                    </a>
+
+                    <a href="#about" class="btn btn-outline">
+                        Learn More
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section about" id="about">
+
+            <div class="container about-content">
+
+                <div class="about-text">
+                    <span class="section-label">ABOUT US</span>
+
+                    <h2>Turning Ideas Into <span>Reality</span></h2>
+
+                    <p>
+                        Welcome to NovaWeb! We believe that every
+                        great idea deserves a beautiful digital home.
+                    </p>
+
+                    <p>
+                        Our goal is to create user-friendly,
+                        responsive and modern websites that work
+                        smoothly across all devices.
+                    </p>
+
+                    <a href="#contact" class="btn btn-primary">
+                        Contact Us
+                    </a>
+                </div>
+
+                <div class="about-card">
+                    <div class="about-icon">✦</div>
+                    <h3>Creative Design</h3>
+                    <p>
+                        Modern layouts, attractive colors and
+                        excellent user experiences.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Services Section -->
+        <section class="section services" id="services">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">WHAT WE DO</span>
+                    <h2>Our <span>Services</span></h2>
+                    <p>Everything you need to build your online presence.</p>
+                </div>
+
+                <div class="services-grid">
+
+                    <article class="service-card">
+                        <div class="service-icon">💻</div>
+                        <h3>Web Development</h3>
+                        <p>
+                            Clean and responsive websites
+                            built with modern technologies.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">🎨</div>
+                        <h3>Web Design</h3>
+                        <p>
+                            Beautiful designs that make
+                            your website stand out.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">⚡</div>
+                        <h3>Fast Performance</h3>
+                        <p>
+                            Lightweight websites designed
+                            for smooth performance.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact" id="contact">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">GET IN TOUCH</span>
+                    <h2>Let's <span>Connect</span></h2>
+                    <p>Have a question? Send us a message.</p>
+                </div>
+
+                <form id="contactForm" class="contact-form">
+
+                    <label for="name">Your Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+                    <label for="email">Your Email</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                    <label for="message">Your Message</label>
+                    <textarea
+                        id="message"
+                        rows="5"
+                        placeholder="Write your message..."
+                        required
+                    ></textarea>
+
+                    <button type="submit" class="btn btn-primary">
+                        Send Message
+                    </button>
+
+                    <p id="formStatus" class="form-status"
+                        aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <a href="#home" class="logo footer-logo">
+                Nova<span>Web.</span>
+            </a>
+
+            <p>
+                Creating modern digital experiences.
+            </p>
+
+            <p class="copyright">
+                &copy; <span id="year"></span> NovaWeb.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
     </footer>
 
     <script src="main.js"></script>
+
 </body>
 </html>
